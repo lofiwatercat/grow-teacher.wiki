@@ -19,7 +19,7 @@
             "name": "pencils",
             "totalCost": 15,
             "amount": 30,
-            "comments": "",
+            "details": "",
             "status": false,
          },
          {
