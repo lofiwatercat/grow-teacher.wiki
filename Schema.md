@@ -20,12 +20,14 @@
             "totalCost": 15,
             "amount": 30,
             "comments": "",
+            "status": false,
          },
          {
             "name": "markers",
             "totalCost": 25,
             "amount": 30
             "details": "Black or dark colors"
+            "status": true
          }
   ]
 }
