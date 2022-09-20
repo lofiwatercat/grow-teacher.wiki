@@ -8,10 +8,13 @@
 
 `posts` collection
 {
-  author: "Demolition",
-  title: "Need Money",
-  body: "Long Foo Bar Long Foo Bar",
-  items: [
+  "author": {
+    "username": "Demolition",
+    "email": "demo1@user.io"
+  }
+  "title": "Need Money",
+  "body": "Long Foo Bar Long Foo Bar",
+  "items": [
          {
             "name": "pencils",
             "totalCost": 15,
